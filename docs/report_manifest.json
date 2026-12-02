@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-02T16:37:10+08:00",
-  "updated_by": "S2",
-  "report_data_cutoff": "2026-12-02T16:37:10+08:00",
+  "updated_at": "2026-12-02T20:48:38+08:00",
+  "updated_by": "server1",
+  "report_data_cutoff": "2026-12-02T20:48:38+08:00",
   "files": [
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.docx",
-      "sha256": "5579601da6702365ec1abda2ab944ad891a0f3904340ffb47a1e09b063036b75",
-      "bytes": 82060
+      "sha256": "592a643663ff524e671543bdc2318626da00b27737447f52a3f5dcb812ea7f04",
+      "bytes": 83727
     },
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.pdf",
-      "sha256": "9de511b392b4fe5ebe80e9e9c7b5c9a66a637293bb8a4a0758212c7ba24f9899",
-      "bytes": 301798
+      "sha256": "b17dad80694ce7e314923246b2e407cc579c7b35aa8cd37a5ee96faccbf4de69",
+      "bytes": 329053
     }
   ],
   "local_results_snapshot": "results/server1/latest.json",
@@ -169,10 +169,26 @@
   },
   "pdf_export": {
     "producer": "LibreOffice 24.2",
-    "pages": 17,
-    "matches_updated_docx": false,
-    "updated_data_visible_in_pdf": false,
-    "blue_data_color": "4F81BD/accent1",
-    "note": "DOCX updated with C7 non-PO data. PDF was not regenerated on server2 because no office converter is available."
+    "pages": 20,
+    "matches_updated_docx": true,
+    "updated_data_visible_in_pdf": true,
+    "blue_data_color": "4F81BD/accent1"
+  },
+  "local_additions_20261202": {
+    "scope": "2026-11-29 through 2026-12-02",
+    "blue_in_doc": true,
+    "complete_groups": [
+      "D1_OVOBW631",
+      "D2_OVOBW631",
+      "D3_OVOBW631",
+      "C0_fixed389_unified_resource",
+      "C1_fixed389_unified_resource",
+      "C2_fixed389_unified_resource"
+    ],
+    "excluded_incomplete_groups": [
+      "C3_fixed389_unified_resource"
+    ],
+    "attention_implementation": "SDPA for C0-C2 unified resource rerun because local FlashAttention binary is incompatible with torch 2.5.1+cu121",
+    "c0_c1_c2_output_root": "outputs/resource_metrics_unified_20261202_389"
   }
 }
