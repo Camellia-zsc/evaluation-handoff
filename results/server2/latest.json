@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "server_id": "S2",
-  "snapshot_at": "2026-11-28T01:21:28+08:00",
+  "snapshot_at": "2026-12-02T16:05:32+08:00",
   "physical_gpu_constraint": [
     3
   ],
@@ -12719,6 +12719,36 @@
       "long_visual_vector_budget": 5120,
       "config_sha256": "13593a6dcb9b444cafe24437c53b8221aab204d345784a9ec2102be4f599c07c",
       "manifest_sha256": "7fdd5511c1ff6213585c69e02df2a8384c4414c9cec4eccf48e54785a5ba065d"
+    },
+    "C7_StreamingBench_nonPO": {
+      "parent_document_group": "C7",
+      "parent_configuration": "Stage4 C7 no event-text compensation",
+      "checkpoint_name": "StreamForest-Qwen2-7B",
+      "benchmark": "StreamingBench_full_nonPO",
+      "status": "complete_with_data_failures",
+      "physical_gpu": 3,
+      "visual_compression": [
+        729,
+        365,
+        183
+      ],
+      "statistics": {
+        "expected": 4250,
+        "attempted": 4250,
+        "successful": 4248,
+        "failed": 2,
+        "correct": 2695,
+        "accuracy_fixed_denominator": 0.6341176470588236,
+        "task_macro_accuracy": 0.6284195078225775,
+        "group_macro_accuracy": 0.536088888888889,
+        "known_failures": [
+          "Real-Time Visual Understanding_sample_332_4",
+          "Real-Time Visual Understanding_sample_332_5"
+        ]
+      },
+      "report_project_relative_path": "remote_execution/research_design/C7_StreamingBench非PO评测报告_20261129.md",
+      "result_archive_project_relative_path": "remote_execution/research_design/C7_StreamingBench非PO评测结果_20261129.tar.gz",
+      "data_cutoff": "2026-12-02T16:05:32+08:00"
     }
   },
   "queue_order": [

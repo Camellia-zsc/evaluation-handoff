@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-28T16:30:11.277114+08:00",
+  "updated_at": "2026-12-02T16:05:32+08:00",
   "updated_by": "S2",
-  "report_data_cutoff": "2026-11-28T16:30:11.277114+08:00",
+  "report_data_cutoff": "2026-12-02T16:05:32+08:00",
   "files": [
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.docx",
-      "sha256": "29e7906c6fa321840c254d2bd846b2bb4f39034442dfb04b689a364fd4930b40",
-      "bytes": 79773
+      "sha256": "0fc59262ca16dd611804d55a453992cae1e06e35a9340174e43c970f1439e804",
+      "bytes": 80237
     },
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.pdf",
@@ -21,7 +21,8 @@
     "C3/StreamingBench_nonRealtime1750",
     "C7/OVOBench_full3035_no_event_text",
     "C5/OVOBench_full3035",
-    "C6/OVOBench_full3035"
+    "C6/OVOBench_full3035",
+    "C7/StreamingBench_full_nonPO4250"
   ],
   "partial_group": "B1/StreamingBench_realtime2500: 59/2500 running",
   "unchanged_external_pending_groups": [
@@ -42,7 +43,8 @@
     "remote_server1_content_preserved": true,
     "C6_final_data_updated": true,
     "C6_final_task_macro_percent": 57.8514,
-    "S2_queue_complete": true
+    "S2_queue_complete": true,
+    "C7_streamingbench_nonPO_complete": true
   },
   "new_pending_groups": [
     "B1/StreamingBench_realtime2500"
@@ -65,11 +67,24 @@
       "correct": 1652,
       "failed": 0,
       "status": "complete"
+    },
+    "C7_StreamingBench_nonPO": {
+      "successful": 4248,
+      "attempted": 4250,
+      "expected": 4250,
+      "correct": 2695,
+      "failed": 2,
+      "task_macro_percent": 62.842,
+      "group_macro_percent": 53.6089,
+      "status": "complete_with_data_failures",
+      "report": "remote_execution/research_design/C7_StreamingBench非PO评测报告_20261129.md",
+      "archive": "remote_execution/research_design/C7_StreamingBench非PO评测结果_20261129.tar.gz"
     }
   },
   "completed_server2_groups": [
     "C5/OVOBench_full3035",
-    "C6/OVOBench_full3035"
+    "C6/OVOBench_full3035",
+    "C7/StreamingBench_full_nonPO4250"
   ],
   "pending_groups": {
     "S1": [
@@ -82,8 +97,9 @@
   "pdf_export": {
     "producer": "LibreOffice 24.2",
     "pages": 17,
-    "matches_updated_docx": true,
-    "updated_data_visible_in_pdf": true,
-    "blue_data_color": "4F81BD/accent1"
+    "matches_updated_docx": false,
+    "updated_data_visible_in_pdf": false,
+    "blue_data_color": "4F81BD/accent1",
+    "note": "DOCX updated with C7 non-PO data. PDF was not regenerated on server2 because no office converter is available."
   }
 }
