@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02T16:26:55+08:00",
+  "updated_at": "2026-12-02T16:37:10+08:00",
   "updated_by": "S2",
-  "report_data_cutoff": "2026-12-02T16:26:55+08:00",
+  "report_data_cutoff": "2026-12-02T16:37:10+08:00",
   "files": [
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.docx",
-      "sha256": "ffc3fca2ed6375b9ce291e64876ff829bb2787e3182a8095218acc2cae57d45b",
-      "bytes": 81999
+      "sha256": "5579601da6702365ec1abda2ab944ad891a0f3904340ffb47a1e09b063036b75",
+      "bytes": 82060
     },
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.pdf",
@@ -48,7 +48,8 @@
     "C7_streamingbench_nonPO_complete": true,
     "fixed389_timing_added": true,
     "baseline_document": "上一阶段版本.docx",
-    "baseline_document_scope": "All content in /data/users/zengsichao/home/doc/上一阶段版本.docx treated as previous-stage baseline; later cells/paragraphs marked blue."
+    "baseline_document_scope": "All content in /data/users/zengsichao/home/doc/上一阶段版本.docx treated as previous-stage baseline; later cells/paragraphs marked blue.",
+    "C5_previous_stage_accuracy_normalized": true
   },
   "new_pending_groups": [
     "B1/StreamingBench_realtime2500"
