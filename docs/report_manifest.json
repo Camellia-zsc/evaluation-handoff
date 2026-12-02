@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02T16:05:32+08:00",
+  "updated_at": "2026-12-02T16:26:55+08:00",
   "updated_by": "S2",
-  "report_data_cutoff": "2026-12-02T16:05:32+08:00",
+  "report_data_cutoff": "2026-12-02T16:26:55+08:00",
   "files": [
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.docx",
-      "sha256": "0fc59262ca16dd611804d55a453992cae1e06e35a9340174e43c970f1439e804",
-      "bytes": 80237
+      "sha256": "ffc3fca2ed6375b9ce291e64876ff829bb2787e3182a8095218acc2cae57d45b",
+      "bytes": 81999
     },
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.pdf",
@@ -22,7 +22,8 @@
     "C7/OVOBench_full3035_no_event_text",
     "C5/OVOBench_full3035",
     "C6/OVOBench_full3035",
-    "C7/StreamingBench_full_nonPO4250"
+    "C7/StreamingBench_full_nonPO4250",
+    "fixed389_timing_B2_C3_C5_C6_C7"
   ],
   "partial_group": "B1/StreamingBench_realtime2500: 59/2500 running",
   "unchanged_external_pending_groups": [
@@ -44,7 +45,10 @@
     "C6_final_data_updated": true,
     "C6_final_task_macro_percent": 57.8514,
     "S2_queue_complete": true,
-    "C7_streamingbench_nonPO_complete": true
+    "C7_streamingbench_nonPO_complete": true,
+    "fixed389_timing_added": true,
+    "baseline_document": "上一阶段版本.docx",
+    "baseline_document_scope": "All content in /data/users/zengsichao/home/doc/上一阶段版本.docx treated as previous-stage baseline; later cells/paragraphs marked blue."
   },
   "new_pending_groups": [
     "B1/StreamingBench_realtime2500"
@@ -79,12 +83,80 @@
       "status": "complete_with_data_failures",
       "report": "remote_execution/research_design/C7_StreamingBench非PO评测报告_20261129.md",
       "archive": "remote_execution/research_design/C7_StreamingBench非PO评测结果_20261129.tar.gz"
+    },
+    "fixed389_timing_B2_C3_C5_C6_C7": {
+      "groups": {
+        "B2": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 198,
+          "failed": 0,
+          "task_macro_percent": 54.0067,
+          "mean_total_seconds": 19.542,
+          "mean_question_after_seconds": 1.843,
+          "mean_ttft_seconds": 1.793,
+          "peak_allocated_gib": 17.94,
+          "physical_gpu": 3
+        },
+        "C3": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 204,
+          "failed": 0,
+          "task_macro_percent": 52.6017,
+          "mean_total_seconds": 20.283,
+          "mean_question_after_seconds": 1.829,
+          "mean_ttft_seconds": 1.793,
+          "peak_allocated_gib": 17.961,
+          "physical_gpu": 3
+        },
+        "C5": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 203,
+          "failed": 0,
+          "task_macro_percent": 51.1017,
+          "mean_total_seconds": 16.527,
+          "mean_question_after_seconds": 1.784,
+          "mean_ttft_seconds": 1.749,
+          "peak_allocated_gib": 17.626,
+          "physical_gpu": 3
+        },
+        "C6": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 204,
+          "failed": 0,
+          "task_macro_percent": 52.6017,
+          "mean_total_seconds": 20.3,
+          "mean_question_after_seconds": 1.84,
+          "mean_ttft_seconds": 1.805,
+          "peak_allocated_gib": 17.95,
+          "physical_gpu": 3
+        },
+        "C7": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 204,
+          "failed": 0,
+          "task_macro_percent": 52.6017,
+          "mean_total_seconds": 17.316,
+          "mean_question_after_seconds": 1.817,
+          "mean_ttft_seconds": 1.782,
+          "peak_allocated_gib": 17.958,
+          "physical_gpu": 3
+        }
+      },
+      "question_set": "OVOBench fixed 389 question set",
+      "scope": "B2/C3/C5/C6/C7 fixed 389 timing",
+      "physical_gpu": 3
     }
   },
   "completed_server2_groups": [
     "C5/OVOBench_full3035",
     "C6/OVOBench_full3035",
-    "C7/StreamingBench_full_nonPO4250"
+    "C7/StreamingBench_full_nonPO4250",
+    "fixed389_timing_B2_C3_C5_C6_C7"
   ],
   "pending_groups": {
     "S1": [

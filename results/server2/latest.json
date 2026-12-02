@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "server_id": "S2",
-  "snapshot_at": "2026-12-02T16:05:32+08:00",
+  "snapshot_at": "2026-12-02T16:26:55+08:00",
   "physical_gpu_constraint": [
     3
   ],
@@ -12749,6 +12749,75 @@
       "report_project_relative_path": "remote_execution/research_design/C7_StreamingBench非PO评测报告_20261129.md",
       "result_archive_project_relative_path": "remote_execution/research_design/C7_StreamingBench非PO评测结果_20261129.tar.gz",
       "data_cutoff": "2026-12-02T16:05:32+08:00"
+    },
+    "fixed389_timing_B2_C3_C5_C6_C7": {
+      "benchmark": "OVOBench_fixed389_timing",
+      "status": "complete",
+      "physical_gpu": 3,
+      "groups": {
+        "B2": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 198,
+          "failed": 0,
+          "task_macro_percent": 54.0067,
+          "mean_total_seconds": 19.542,
+          "mean_question_after_seconds": 1.843,
+          "mean_ttft_seconds": 1.793,
+          "peak_allocated_gib": 17.94,
+          "physical_gpu": 3
+        },
+        "C3": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 204,
+          "failed": 0,
+          "task_macro_percent": 52.6017,
+          "mean_total_seconds": 20.283,
+          "mean_question_after_seconds": 1.829,
+          "mean_ttft_seconds": 1.793,
+          "peak_allocated_gib": 17.961,
+          "physical_gpu": 3
+        },
+        "C5": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 203,
+          "failed": 0,
+          "task_macro_percent": 51.1017,
+          "mean_total_seconds": 16.527,
+          "mean_question_after_seconds": 1.784,
+          "mean_ttft_seconds": 1.749,
+          "peak_allocated_gib": 17.626,
+          "physical_gpu": 3
+        },
+        "C6": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 204,
+          "failed": 0,
+          "task_macro_percent": 52.6017,
+          "mean_total_seconds": 20.3,
+          "mean_question_after_seconds": 1.84,
+          "mean_ttft_seconds": 1.805,
+          "peak_allocated_gib": 17.95,
+          "physical_gpu": 3
+        },
+        "C7": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 204,
+          "failed": 0,
+          "task_macro_percent": 52.6017,
+          "mean_total_seconds": 17.316,
+          "mean_question_after_seconds": 1.817,
+          "mean_ttft_seconds": 1.782,
+          "peak_allocated_gib": 17.958,
+          "physical_gpu": 3
+        }
+      },
+      "question_set": "OVOBench_fixed_389_question_set.json",
+      "data_cutoff": "2026-12-02T16:26:55+08:00"
     }
   },
   "queue_order": [

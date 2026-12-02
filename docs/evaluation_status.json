@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T16:05:32+08:00",
+  "updated_at": "2026-12-02T16:26:55+08:00",
   "status_definitions": {
     "S1": "Only an explicitly scheduled and unfinished evaluation on server1, including aggregates waiting for its component tasks",
     "S2": "Only an explicitly scheduled and unfinished evaluation on server2",
@@ -82,7 +82,9 @@
     "C3_nonrt_complete": true,
     "C7_complete": true,
     "B1_RT_started": true,
-    "C7_streamingbench_nonPO_complete": true
+    "C7_streamingbench_nonPO_complete": true,
+    "fixed389_timing_added": true,
+    "baseline_document_used": "上一阶段版本.docx"
   },
   "rule": "A missing result is never evidence of authorization or of a scheduled experiment.",
   "completed_evaluations": {
@@ -167,6 +169,73 @@
       "report": "remote_execution/research_design/C7_StreamingBench非PO评测报告_20261129.md",
       "result_archive": "remote_execution/research_design/C7_StreamingBench非PO评测结果_20261129.tar.gz",
       "completed_at": "2026-12-02T16:05:32+08:00"
+    },
+    "fixed389_timing_B2_C3_C5_C6_C7": {
+      "benchmark": "OVOBench_fixed389_timing",
+      "groups": {
+        "B2": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 198,
+          "failed": 0,
+          "task_macro_percent": 54.0067,
+          "mean_total_seconds": 19.542,
+          "mean_question_after_seconds": 1.843,
+          "mean_ttft_seconds": 1.793,
+          "peak_allocated_gib": 17.94,
+          "physical_gpu": 3
+        },
+        "C3": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 204,
+          "failed": 0,
+          "task_macro_percent": 52.6017,
+          "mean_total_seconds": 20.283,
+          "mean_question_after_seconds": 1.829,
+          "mean_ttft_seconds": 1.793,
+          "peak_allocated_gib": 17.961,
+          "physical_gpu": 3
+        },
+        "C5": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 203,
+          "failed": 0,
+          "task_macro_percent": 51.1017,
+          "mean_total_seconds": 16.527,
+          "mean_question_after_seconds": 1.784,
+          "mean_ttft_seconds": 1.749,
+          "peak_allocated_gib": 17.626,
+          "physical_gpu": 3
+        },
+        "C6": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 204,
+          "failed": 0,
+          "task_macro_percent": 52.6017,
+          "mean_total_seconds": 20.3,
+          "mean_question_after_seconds": 1.84,
+          "mean_ttft_seconds": 1.805,
+          "peak_allocated_gib": 17.95,
+          "physical_gpu": 3
+        },
+        "C7": {
+          "expected": 389,
+          "successful": 389,
+          "correct": 204,
+          "failed": 0,
+          "task_macro_percent": 52.6017,
+          "mean_total_seconds": 17.316,
+          "mean_question_after_seconds": 1.817,
+          "mean_ttft_seconds": 1.782,
+          "peak_allocated_gib": 17.958,
+          "physical_gpu": 3
+        }
+      },
+      "completed_at": "2026-12-02T16:26:55+08:00",
+      "physical_gpu": 3
     }
   }
 }
