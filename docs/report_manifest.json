@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-02T20:48:38+08:00",
+  "updated_at": "2026-12-03T10:17:25+08:00",
   "updated_by": "server1",
-  "report_data_cutoff": "2026-12-02T20:48:38+08:00",
+  "report_data_cutoff": "2026-12-03T10:17:25+08:00",
   "files": [
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.docx",
-      "sha256": "592a643663ff524e671543bdc2318626da00b27737447f52a3f5dcb812ea7f04",
-      "bytes": 83727
+      "sha256": "b16868766dd203747ab65787749f96e8c492e40c389d1a458f4fe919c3535252",
+      "bytes": 84376
     },
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.pdf",
-      "sha256": "b17dad80694ce7e314923246b2e407cc579c7b35aa8cd37a5ee96faccbf4de69",
-      "bytes": 329053
+      "sha256": "5704538010e6192d0724908b8782418bb7bba86b79cf71fcf30c5f39daddb84d",
+      "bytes": 332284
     }
   ],
   "local_results_snapshot": "results/server1/latest.json",
@@ -169,13 +169,13 @@
   },
   "pdf_export": {
     "producer": "LibreOffice 24.2",
-    "pages": 20,
+    "pages": 21,
     "matches_updated_docx": true,
     "updated_data_visible_in_pdf": true,
     "blue_data_color": "4F81BD/accent1"
   },
   "local_additions_20261202": {
-    "scope": "2026-11-29 through 2026-12-02",
+    "scope": "2026-11-29 through 2026-12-03",
     "blue_in_doc": true,
     "complete_groups": [
       "D1_OVOBW631",
@@ -183,11 +183,14 @@
       "D3_OVOBW631",
       "C0_fixed389_unified_resource",
       "C1_fixed389_unified_resource",
-      "C2_fixed389_unified_resource"
+      "C2_fixed389_unified_resource",
+      "C3_fixed389_unified_resource",
+      "C4_fixed389_unified_resource",
+      "C5_fixed389_unified_resource",
+      "C6_fixed389_unified_resource",
+      "C7_fixed389_unified_resource"
     ],
-    "excluded_incomplete_groups": [
-      "C3_fixed389_unified_resource"
-    ],
+    "excluded_incomplete_groups": [],
     "attention_implementation": "SDPA for C0-C2 unified resource rerun because local FlashAttention binary is incompatible with torch 2.5.1+cu121",
     "c0_c1_c2_output_root": "outputs/resource_metrics_unified_20261202_389"
   }
