@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "server_id": "S2",
-  "snapshot_at": "2026-12-02T16:26:55+08:00",
+  "snapshot_at": "2026-12-09T18:57:33+08:00",
   "physical_gpu_constraint": [
     3
   ],
@@ -12818,6 +12818,56 @@
       },
       "question_set": "OVOBench_fixed_389_question_set.json",
       "data_cutoff": "2026-12-02T16:26:55+08:00"
+    },
+    "C5_StreamingBench_nonPO": {
+      "benchmark": "StreamingBench_full_nonPO",
+      "status": "complete_with_data_failures",
+      "physical_gpu": 3,
+      "visual_compression": [
+        729,
+        365,
+        183
+      ],
+      "statistics": {
+        "expected": 4250,
+        "attempted": 4250,
+        "successful": 4248,
+        "failed": 2,
+        "correct": 2678,
+        "accuracy_fixed_denominator": 0.6301,
+        "task_macro_accuracy": 0.6242,
+        "mean_total_seconds": 50.947,
+        "mean_question_after_seconds": 1.861,
+        "mean_ttft_seconds": 1.786,
+        "peak_allocated_gib": 17.626,
+        "peak_reserved_gib": 18.789
+      },
+      "data_cutoff": "2026-12-09T18:57:33+08:00"
+    },
+    "C6_StreamingBench_nonPO": {
+      "benchmark": "StreamingBench_full_nonPO",
+      "status": "complete_with_data_failures",
+      "physical_gpu": 3,
+      "visual_compression": [
+        729,
+        365,
+        183
+      ],
+      "statistics": {
+        "expected": 4250,
+        "attempted": 4250,
+        "successful": 4248,
+        "failed": 2,
+        "correct": 2687,
+        "accuracy_fixed_denominator": 0.6322,
+        "task_macro_accuracy": 0.6263000000000001,
+        "mean_total_seconds": 54.802,
+        "mean_question_after_seconds": 1.947,
+        "mean_ttft_seconds": 1.878,
+        "peak_allocated_gib": 17.955,
+        "peak_reserved_gib": 19.504
+      },
+      "data_cutoff": "2026-12-09T18:57:33+08:00"
     }
   },
   "queue_order": [

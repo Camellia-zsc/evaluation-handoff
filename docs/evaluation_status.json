@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T16:26:55+08:00",
+  "updated_at": "2026-12-09T18:57:33+08:00",
   "status_definitions": {
     "S1": "Only an explicitly scheduled and unfinished evaluation on server1, including aggregates waiting for its component tasks",
     "S2": "Only an explicitly scheduled and unfinished evaluation on server2",
@@ -84,7 +84,8 @@
     "B1_RT_started": true,
     "C7_streamingbench_nonPO_complete": true,
     "fixed389_timing_added": true,
-    "baseline_document_used": "上一阶段版本.docx"
+    "baseline_document_used": "上一阶段版本.docx",
+    "C5_C6_streamingbench_nonPO_complete": true
   },
   "rule": "A missing result is never evidence of authorization or of a scheduled experiment.",
   "completed_evaluations": {
@@ -235,6 +236,32 @@
         }
       },
       "completed_at": "2026-12-02T16:26:55+08:00",
+      "physical_gpu": 3
+    },
+    "C5_StreamingBench_nonPO": {
+      "benchmark": "StreamingBench_full_nonPO",
+      "expected": 4250,
+      "attempted": 4250,
+      "successful": 4248,
+      "failed": 2,
+      "correct": 2678,
+      "accuracy_fixed_denominator": 0.6301,
+      "task_macro_percent": 62.42,
+      "status": "complete_with_data_failures",
+      "completed_at": "2026-12-09T18:57:33+08:00",
+      "physical_gpu": 3
+    },
+    "C6_StreamingBench_nonPO": {
+      "benchmark": "StreamingBench_full_nonPO",
+      "expected": 4250,
+      "attempted": 4250,
+      "successful": 4248,
+      "failed": 2,
+      "correct": 2687,
+      "accuracy_fixed_denominator": 0.6322,
+      "task_macro_percent": 62.63,
+      "status": "complete_with_data_failures",
+      "completed_at": "2026-12-09T18:57:33+08:00",
       "physical_gpu": 3
     }
   }

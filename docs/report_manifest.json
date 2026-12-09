@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03T10:17:25+08:00",
+  "updated_at": "2026-12-09T18:57:33+08:00",
   "updated_by": "server1",
-  "report_data_cutoff": "2026-12-03T10:17:25+08:00",
+  "report_data_cutoff": "2026-12-09T18:57:33+08:00",
   "files": [
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.docx",
-      "sha256": "b16868766dd203747ab65787749f96e8c492e40c389d1a458f4fe919c3535252",
-      "bytes": 84376
+      "sha256": "2eae26e2a56c6b8ca60286ee6750d6bad2ac829dc2c9fe64165f3f9a1353ba68",
+      "bytes": 85216
     },
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.pdf",
@@ -23,7 +23,9 @@
     "C5/OVOBench_full3035",
     "C6/OVOBench_full3035",
     "C7/StreamingBench_full_nonPO4250",
-    "fixed389_timing_B2_C3_C5_C6_C7"
+    "fixed389_timing_B2_C3_C5_C6_C7",
+    "C5/StreamingBench_full_nonPO4250",
+    "C6/StreamingBench_full_nonPO4250"
   ],
   "partial_group": "B1/StreamingBench_realtime2500: 59/2500 running",
   "unchanged_external_pending_groups": [
@@ -49,7 +51,8 @@
     "fixed389_timing_added": true,
     "baseline_document": "上一阶段版本.docx",
     "baseline_document_scope": "All content in /data/users/zengsichao/home/doc/上一阶段版本.docx treated as previous-stage baseline; later cells/paragraphs marked blue.",
-    "C5_previous_stage_accuracy_normalized": true
+    "C5_previous_stage_accuracy_normalized": true,
+    "C5_C6_streamingbench_nonPO_complete": true
   },
   "new_pending_groups": [
     "B1/StreamingBench_realtime2500"
@@ -151,13 +154,37 @@
       "question_set": "OVOBench fixed 389 question set",
       "scope": "B2/C3/C5/C6/C7 fixed 389 timing",
       "physical_gpu": 3
+    },
+    "C5_StreamingBench_nonPO": {
+      "expected": 4250,
+      "attempted": 4250,
+      "successful": 4248,
+      "failed": 2,
+      "correct": 2678,
+      "accuracy_fixed_denominator": 0.6301,
+      "task_macro_percent": 62.42,
+      "status": "complete_with_data_failures",
+      "physical_gpu": 3
+    },
+    "C6_StreamingBench_nonPO": {
+      "expected": 4250,
+      "attempted": 4250,
+      "successful": 4248,
+      "failed": 2,
+      "correct": 2687,
+      "accuracy_fixed_denominator": 0.6322,
+      "task_macro_percent": 62.63,
+      "status": "complete_with_data_failures",
+      "physical_gpu": 3
     }
   },
   "completed_server2_groups": [
     "C5/OVOBench_full3035",
     "C6/OVOBench_full3035",
     "C7/StreamingBench_full_nonPO4250",
-    "fixed389_timing_B2_C3_C5_C6_C7"
+    "fixed389_timing_B2_C3_C5_C6_C7",
+    "C5/StreamingBench_full_nonPO4250",
+    "C6/StreamingBench_full_nonPO4250"
   ],
   "pending_groups": {
     "S1": [
@@ -170,9 +197,10 @@
   "pdf_export": {
     "producer": "LibreOffice 24.2",
     "pages": 21,
-    "matches_updated_docx": true,
-    "updated_data_visible_in_pdf": true,
-    "blue_data_color": "4F81BD/accent1"
+    "matches_updated_docx": false,
+    "updated_data_visible_in_pdf": false,
+    "blue_data_color": "4F81BD/accent1",
+    "note": "DOCX updated with C5/C6 StreamingBench results on 2026-12-09; PDF was not regenerated because no office converter is available on server2."
   },
   "local_additions_20261202": {
     "scope": "2026-11-29 through 2026-12-03",

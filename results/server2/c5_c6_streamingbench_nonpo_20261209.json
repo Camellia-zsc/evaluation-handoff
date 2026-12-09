@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "server_id": "S2",
+  "benchmark": "StreamingBench_full_nonPO",
+  "expected": 4250,
+  "physical_gpu": 3,
+  "visual_compression": [
+    729,
+    365,
+    183
+  ],
+  "accuracy_aggregation": "equal task weight; fixed denominators; official mcq_acc",
+  "known_failures": [
+    "Real-Time Visual Understanding_sample_332_4",
+    "Real-Time Visual Understanding_sample_332_5"
+  ],
+  "known_failure_reason": "Official sample_332 video has a DECORD packet decode failure; counted wrong under fixed denominators.",
+  "generated_at": "2026-12-09T18:58:12+08:00",
+  "groups": {
+    "C5": {
+      "status": "complete_with_data_failures",
+      "expected": 4250,
+      "attempted": 4250,
+      "successful": 4248,
+      "failed": 2,
+      "correct": 2678,
+      "accuracy_fixed_denominator": 0.6301176470588236,
+      "task_macro_accuracy": 0.6242400367945486,
+      "group_macro_accuracy": 0.5370444444444445,
+      "by_group": {
+        "realtime": {
+          "expected_questions": 2500,
+          "successful_questions": 2498,
+          "correct": 1957,
+          "accuracy_fixed_denominator": 0.7828
+        },
+        "contextual": {
+          "expected_questions": 750,
+          "successful_questions": 750,
+          "correct": 322,
+          "accuracy_fixed_denominator": 0.42933333333333334
+        },
+        "omni_source": {
+          "expected_questions": 1000,
+          "successful_questions": 1000,
+          "correct": 399,
+          "accuracy_fixed_denominator": 0.399
+        }
+      },
+      "by_task": {
+        "OP": {
+          "expected_questions": 369,
+          "successful_questions": 369,
+          "correct": 317,
+          "accuracy_fixed_denominator": 0.8590785907859079
+        },
+        "CR": {
+          "expected_questions": 128,
+          "successful_questions": 128,
+          "correct": 104,
+          "accuracy_fixed_denominator": 0.8125
+        },
+        "ATP": {
+          "expected_questions": 312,
+          "successful_questions": 311,
+          "correct": 269,
+          "accuracy_fixed_denominator": 0.8621794871794872
+        },
+        "TRU": {
+          "expected_questions": 321,
+          "successful_questions": 321,
+          "correct": 250,
+          "accuracy_fixed_denominator": 0.778816199376947
+        },
+        "EU": {
+          "expected_questions": 159,
+          "successful_questions": 158,
+          "correct": 127,
+          "accuracy_fixed_denominator": 0.7987421383647799
+        },
+        "AP": {
+          "expected_questions": 352,
+          "successful_questions": 352,
+          "correct": 268,
+          "accuracy_fixed_denominator": 0.7613636363636364
+        },
+        "SPU": {
+          "expected_questions": 246,
+          "successful_questions": 246,
+          "correct": 173,
+          "accuracy_fixed_denominator": 0.7032520325203252
+        },
+        "CS": {
+          "expected_questions": 317,
+          "successful_questions": 317,
+          "correct": 262,
+          "accuracy_fixed_denominator": 0.8264984227129337
+        },
+        "PR": {
+          "expected_questions": 108,
+          "successful_questions": 108,
+          "correct": 84,
+          "accuracy_fixed_denominator": 0.7777777777777778
+        },
+        "CNT": {
+          "expected_questions": 188,
+          "successful_questions": 188,
+          "correct": 103,
+          "accuracy_fixed_denominator": 0.5478723404255319
+        },
+        "SQA": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 128,
+          "accuracy_fixed_denominator": 0.512
+        },
+        "MCR": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 90,
+          "accuracy_fixed_denominator": 0.36
+        },
+        "ACU": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 104,
+          "accuracy_fixed_denominator": 0.416
+        },
+        "ER": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 105,
+          "accuracy_fixed_denominator": 0.42
+        },
+        "SCU": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 75,
+          "accuracy_fixed_denominator": 0.3
+        },
+        "SD": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 95,
+          "accuracy_fixed_denominator": 0.38
+        },
+        "MA": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 124,
+          "accuracy_fixed_denominator": 0.496
+        }
+      },
+      "timing": {
+        "total_seconds": {
+          "count": 4248,
+          "sum": 216423.1206082005,
+          "mean": 50.94706229006603
+        },
+        "question_latency_seconds": {
+          "count": 4248,
+          "sum": 7905.286947319029,
+          "mean": 1.8609432550186038
+        },
+        "ttft_seconds": {
+          "count": 4248,
+          "sum": 7587.009507626732,
+          "mean": 1.7860191872944284
+        }
+      },
+      "peak_gpu_allocated_gib": 17.626304626464844,
+      "peak_gpu_reserved_gib": 18.7890625
+    },
+    "C6": {
+      "status": "complete_with_data_failures",
+      "expected": 4250,
+      "attempted": 4250,
+      "successful": 4248,
+      "failed": 2,
+      "correct": 2687,
+      "accuracy_fixed_denominator": 0.632235294117647,
+      "task_macro_accuracy": 0.6262694237769657,
+      "group_macro_accuracy": 0.5345333333333333,
+      "by_group": {
+        "realtime": {
+          "expected_questions": 2500,
+          "successful_questions": 2498,
+          "correct": 1979,
+          "accuracy_fixed_denominator": 0.7916
+        },
+        "contextual": {
+          "expected_questions": 750,
+          "successful_questions": 750,
+          "correct": 312,
+          "accuracy_fixed_denominator": 0.416
+        },
+        "omni_source": {
+          "expected_questions": 1000,
+          "successful_questions": 1000,
+          "correct": 396,
+          "accuracy_fixed_denominator": 0.396
+        }
+      },
+      "by_task": {
+        "OP": {
+          "expected_questions": 369,
+          "successful_questions": 369,
+          "correct": 315,
+          "accuracy_fixed_denominator": 0.8536585365853658
+        },
+        "CR": {
+          "expected_questions": 128,
+          "successful_questions": 128,
+          "correct": 105,
+          "accuracy_fixed_denominator": 0.8203125
+        },
+        "ATP": {
+          "expected_questions": 312,
+          "successful_questions": 311,
+          "correct": 270,
+          "accuracy_fixed_denominator": 0.8653846153846154
+        },
+        "TRU": {
+          "expected_questions": 321,
+          "successful_questions": 321,
+          "correct": 257,
+          "accuracy_fixed_denominator": 0.8006230529595015
+        },
+        "EU": {
+          "expected_questions": 159,
+          "successful_questions": 158,
+          "correct": 130,
+          "accuracy_fixed_denominator": 0.8176100628930818
+        },
+        "AP": {
+          "expected_questions": 352,
+          "successful_questions": 352,
+          "correct": 269,
+          "accuracy_fixed_denominator": 0.7642045454545454
+        },
+        "SPU": {
+          "expected_questions": 246,
+          "successful_questions": 246,
+          "correct": 174,
+          "accuracy_fixed_denominator": 0.7073170731707317
+        },
+        "CS": {
+          "expected_questions": 317,
+          "successful_questions": 317,
+          "correct": 273,
+          "accuracy_fixed_denominator": 0.861198738170347
+        },
+        "PR": {
+          "expected_questions": 108,
+          "successful_questions": 108,
+          "correct": 85,
+          "accuracy_fixed_denominator": 0.7870370370370371
+        },
+        "CNT": {
+          "expected_questions": 188,
+          "successful_questions": 188,
+          "correct": 101,
+          "accuracy_fixed_denominator": 0.5372340425531915
+        },
+        "SQA": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 124,
+          "accuracy_fixed_denominator": 0.496
+        },
+        "MCR": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 88,
+          "accuracy_fixed_denominator": 0.352
+        },
+        "ACU": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 100,
+          "accuracy_fixed_denominator": 0.4
+        },
+        "ER": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 104,
+          "accuracy_fixed_denominator": 0.416
+        },
+        "SCU": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 74,
+          "accuracy_fixed_denominator": 0.296
+        },
+        "SD": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 96,
+          "accuracy_fixed_denominator": 0.384
+        },
+        "MA": {
+          "expected_questions": 250,
+          "successful_questions": 250,
+          "correct": 122,
+          "accuracy_fixed_denominator": 0.488
+        }
+      },
+      "timing": {
+        "total_seconds": {
+          "count": 4248,
+          "sum": 232798.24360366512,
+          "mean": 54.80184642270836
+        },
+        "question_latency_seconds": {
+          "count": 4248,
+          "sum": 8272.279482956583,
+          "mean": 1.9473350948579526
+        },
+        "ttft_seconds": {
+          "count": 4248,
+          "sum": 7978.579915362352,
+          "mean": 1.878196778569292
+        }
+      },
+      "peak_gpu_allocated_gib": 17.954902172088623,
+      "peak_gpu_reserved_gib": 19.50390625
+    }
+  }
+}
