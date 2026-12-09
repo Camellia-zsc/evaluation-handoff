@@ -40,9 +40,7 @@
   "StreamingBench_not_arranged": [
     "B3",
     "C1",
-    "C4",
-    "C5",
-    "C6"
+    "C4"
   ],
   "B1_scope": "nonRealtime1750 complete; realtime2500 running after C7; no combined 17-task total until both scopes are complete",
   "three_video_resource_unmeasured": [
@@ -50,21 +48,16 @@
     "B3",
     "C3",
     "C4",
-    "C5",
-    "C6",
     "C7",
     "B1_RT"
   ],
-  "389_question_resource_unmeasured": [
-    "B2",
-    "C3"
-  ],
+  "389_question_resource_unmeasured": [],
   "checks": {
     "all_seven_report_tables_audited": true,
     "A_group_S1_or_S2_count": 0,
     "unmeasured_resources_S1_or_S2_count": 0,
     "remaining_S1_cells": 0,
-    "remaining_S2_cells": 58,
+    "remaining_S2_cells": 0,
     "all_existing_numeric_cells_preserved": true,
     "evaluation_queue_changed": true,
     "C2_nonrt_complete": true,
@@ -85,7 +78,8 @@
     "C7_streamingbench_nonPO_complete": true,
     "fixed389_timing_added": true,
     "baseline_document_used": "上一阶段版本.docx",
-    "C5_C6_streamingbench_nonPO_complete": true
+    "C5_C6_streamingbench_nonPO_complete": true,
+    "fixed389_B2_C3_complete": true
   },
   "rule": "A missing result is never evidence of authorization or of a scheduled experiment.",
   "completed_evaluations": {
