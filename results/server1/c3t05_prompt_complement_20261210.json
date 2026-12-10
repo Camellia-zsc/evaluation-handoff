@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "group": "C3T05",
+  "parent_configuration": "C3",
+  "benchmark": "OVOBench_full3035",
+  "status": "complete",
+  "completed_at": "2026-12-10",
+  "change": "仅替换事件补充摘要与事件摘要重写提示词；视觉预算、事件形成、N/D/A、KV压缩和回答流程沿用C3",
+  "prompt_ablation": {
+    "parent": "C3",
+    "only_changed": "event_summary_append_and_rewrite_prompts",
+    "summary_cost_threshold": 0.5,
+    "summary_max_new_tokens": 35,
+    "event_text_max_tokens": 100,
+    "append_prompt_version": "complementary_fine_grained_visual_evidence_v1",
+    "rewrite_prompt_version": "evidence_preserving_compact_record_v1"
+  },
+  "configuration": {
+    "backbone": "StreamForest Stage4 / StreamForest-Pretrain-Qwen2-7B",
+    "frontend_mode": "streamforest_aligned",
+    "visual_compression": [
+      729,
+      365,
+      183
+    ],
+    "recent_budget": 729,
+    "long_visual_budget": 5120,
+    "persistent_visual_text_shared_budget": 3000,
+    "text_budget": 2000,
+    "summary_cost_threshold": 0.5,
+    "summary_max_new_tokens": 35,
+    "event_text_max_tokens": 100,
+    "weights": {
+      "N": 0.3,
+      "D": 0.4,
+      "A": 0.3
+    },
+    "attention_inverted_A": true,
+    "attention_implementation": "flash_attention_2"
+  },
+  "accuracy": {
+    "expected": 3035,
+    "attempted": 3035,
+    "successful": 3035,
+    "failed": 0,
+    "correct": 1659,
+    "micro": 0.5466227347611202,
+    "task_macro": 0.5811437897259396,
+    "group_macro": 0.5644736420395844,
+    "by_task": {
+      "EPM": {
+        "expected": 297,
+        "attempted": 297,
+        "successful": 297,
+        "correct": 182,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.6127946127946128
+      },
+      "ASI": {
+        "expected": 148,
+        "attempted": 148,
+        "successful": 148,
+        "correct": 96,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.6486486486486487
+      },
+      "HLD": {
+        "expected": 186,
+        "attempted": 186,
+        "successful": 186,
+        "correct": 62,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.3333333333333333
+      },
+      "STU": {
+        "expected": 178,
+        "attempted": 178,
+        "successful": 178,
+        "correct": 87,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.4887640449438202
+      },
+      "OJR": {
+        "expected": 184,
+        "attempted": 184,
+        "successful": 184,
+        "correct": 121,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.657608695652174
+      },
+      "ATR": {
+        "expected": 116,
+        "attempted": 116,
+        "successful": 116,
+        "correct": 79,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.6810344827586207
+      },
+      "ACR": {
+        "expected": 109,
+        "attempted": 109,
+        "successful": 109,
+        "correct": 59,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.5412844036697247
+      },
+      "OCR": {
+        "expected": 149,
+        "attempted": 149,
+        "successful": 149,
+        "correct": 111,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.7449664429530202
+      },
+      "FPD": {
+        "expected": 101,
+        "attempted": 101,
+        "successful": 101,
+        "correct": 68,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.6732673267326733
+      },
+      "REC": {
+        "expected": 698,
+        "attempted": 698,
+        "successful": 698,
+        "correct": 214,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.30659025787965616
+      },
+      "SSR": {
+        "expected": 629,
+        "attempted": 629,
+        "successful": 629,
+        "correct": 439,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.6979332273449921
+      },
+      "CRR": {
+        "expected": 240,
+        "attempted": 240,
+        "successful": 240,
+        "correct": 141,
+        "failed": 0,
+        "accuracy_fixed_denominator": 0.5875
+      }
+    },
+    "by_group_macro": {
+      "backward": 0.531592198258865,
+      "realtime": 0.6311542327850055,
+      "forward": 0.5306744950748827
+    }
+  },
+  "timing": {
+    "total_seconds": {
+      "count": 3035,
+      "sum": 84723.23366958788,
+      "mean": 27.915398243686287,
+      "min": 0.4887868599034846,
+      "max": 446.11198198096827,
+      "median": 11.606611743103713
+    },
+    "question_response_latency_seconds": {
+      "count": 3035,
+      "sum": 5323.917153280694,
+      "mean": 1.7541736913610195,
+      "min": 0.2851038631051779,
+      "max": 2.5165325361303985,
+      "median": 1.9051911369897425
+    },
+    "ttft_seconds": {
+      "count": 3035,
+      "sum": 5218.095823013224,
+      "mean": 1.7193066962152301,
+      "min": 0.25568765634670854,
+      "max": 2.3129464690573514,
+      "median": 1.872469203080982
+    },
+    "video_processing_seconds": {
+      "count": 3035,
+      "sum": 79270.69598524692,
+      "mean": 26.118845464661256,
+      "min": 0.12298678839579225,
+      "max": 443.8674871479161,
+      "median": 9.680564919952303
+    }
+  },
+  "resource": {
+    "peak_gpu_allocated_gib": {
+      "count": 3035,
+      "sum": 52464.396260261536,
+      "mean": 17.286456757911544,
+      "min": 15.267043113708496,
+      "max": 17.76777458190918,
+      "median": 17.49793767929077
+    },
+    "peak_gpu_reserved_gib": {
+      "count": 3035,
+      "sum": 54439.49609375,
+      "mean": 17.93723100288303,
+      "min": 15.392578125,
+      "max": 18.666015625,
+      "median": 18.55859375
+    },
+    "nvml_peak_process_gpu_bytes": {
+      "count": 3035,
+      "sum": 59917836746752.0,
+      "mean": 19742285583.77331,
+      "min": 16953376768.0,
+      "max": 20533215232.0,
+      "median": 20417871872.0
+    },
+    "peak_cpu_rss_bytes": {
+      "count": 3035,
+      "sum": 9552437526528.0,
+      "mean": 3147425873.6500826,
+      "min": 2072592384.0,
+      "max": 20738998272.0,
+      "median": 2615238656.0
+    },
+    "gpu_resident_kv_bytes": {
+      "count": 0,
+      "sum": 0,
+      "mean": null,
+      "min": null,
+      "max": null,
+      "median": null
+    },
+    "peak_gpu_resident_kv_bytes": {
+      "count": 0,
+      "sum": 0,
+      "mean": null,
+      "min": null,
+      "max": null,
+      "median": null
+    }
+  },
+  "summary_activity": {
+    "questions_with_summary_records": 990,
+    "summary_records": 5362,
+    "summary_tokens_from_records": 211839,
+    "summary_append_seconds_mean": 3.2169674769907735,
+    "summary_rewrite_seconds_mean": 0.17099091390660262,
+    "summary_total_seconds_mean": 3.387958390897376
+  },
+  "aggregation_note": "准确率同时保留全题微平均与12任务等权宏平均；本组完整覆盖3035题。",
+  "source_files": {
+    "metrics": "results/server1/c3t05_prompt_complement_20261210.json",
+    "prompt_policy": "prompt-only ablation; full prompt text retained in local experiment record"
+  }
+}

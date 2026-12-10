@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "server_id": "S1",
-  "snapshot_at": "2026-11-28T16:30:11.277114+08:00",
+  "snapshot_at": "2026-12-10T00:00:00+08:00",
   "scope": "Verified local formal StreamingBench nonRealtime1750 records; C7 OVOBench no-text ablation is partial; B1 real-time visual 2500 is queued; smoke excluded",
   "accuracy_aggregation": "Equal task weight; complete fixed denominators; exhausted failures count wrong",
   "timing_aggregation": "Mean across successful questions; native seconds includes cleanup",
@@ -534,7 +534,7 @@
   },
   "status_policy": "../../docs/evaluation_status.json",
   "A_group_additional_evaluations_scheduled": false,
-  "report_status": "C3 nonRealtime1750 complete with one B0 exhausted failure; C7 OVOBench no-text complete (3035/3035, 58.48% task macro); B1 real-time visual running (59/2500)",
+  "report_status": "C3T05 prompt-only OVOBench complete (3035/3035, 12-task macro 58.114%); existing pending entries preserved",
   "pending_evaluations": {
     "B1_RT": {
       "benchmark": "StreamingBench_realtime2500",
@@ -557,6 +557,18 @@
       "successful": 3035,
       "accuracy_task_macro": 0.5847586720078737,
       "mean_seconds": 24.817527975908693
+    },
+    "C3T05_OVOBench_full3035_prompt_ablation": {
+      "benchmark": "OVOBench_full3035",
+      "attempted": 3035,
+      "successful": 3035,
+      "failed": 0,
+      "correct": 1659,
+      "accuracy_task_macro": 0.5811437897259396,
+      "accuracy_micro": 0.5466227347611202,
+      "mean_seconds": 27.915398243686287,
+      "peak_allocated_gib": 17.76777458190918,
+      "result_file": "results/server1/c3t05_prompt_complement_20261210.json"
     }
   }
 }
