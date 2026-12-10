@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T18:57:33+08:00",
+  "updated_at": "2026-12-10T00:00:00+08:00",
   "status_definitions": {
     "S1": "Only an explicitly scheduled and unfinished evaluation on server1, including aggregates waiting for its component tasks",
     "S2": "Only an explicitly scheduled and unfinished evaluation on server2",
@@ -66,7 +66,7 @@
     "C7_partial_not_published": false,
     "C5_final_data_updated": true,
     "C5_final_task_macro_percent": 57.2293,
-    "C6_live_progress_successful": 819,
+    "C6_live_progress_successful": 3035,
     "new_data_blue": true,
     "server1_queue_preserved": true,
     "C6_final_data_updated": true,
@@ -79,7 +79,11 @@
     "fixed389_timing_added": true,
     "baseline_document_used": "上一阶段版本.docx",
     "C5_C6_streamingbench_nonPO_complete": true,
-    "fixed389_B2_C3_complete": true
+    "fixed389_B2_C3_complete": true,
+    "C5_streamingbench_task_macro_percent": 62.42,
+    "C6_streamingbench_task_macro_percent": 62.63,
+    "B1_RT_attempted": 59,
+    "B1_RT_successful": 59
   },
   "rule": "A missing result is never evidence of authorization or of a scheduled experiment.",
   "completed_evaluations": {
@@ -122,9 +126,22 @@
       "accuracy_task_macro": 0.6284195078225775,
       "accuracy_group_macro": 0.536088888888889,
       "accuracy_fixed_denominator": 0.6341176470588236
+    },
+    "C3T05_OVOBench_full3035_prompt_ablation": {
+      "attempted": 3035,
+      "successful": 3035,
+      "failed": 0,
+      "correct": 1659,
+      "accuracy_micro_percent": 54.662,
+      "accuracy_task_macro_percent": 58.114,
+      "mean_seconds": 27.915,
+      "peak_allocated_gib": 17.768,
+      "status": "complete",
+      "completed_at": "2026-12-10",
+      "result_file": "results/server1/c3t05_prompt_complement_20261210.json"
     }
   },
-  "updated_by": "S2",
+  "updated_by": "S1",
   "completed_server2_evaluations": {
     "C5": {
       "benchmark": "OVOBench_full3035",
@@ -243,7 +260,26 @@
       "task_macro_percent": 62.42,
       "status": "complete_with_data_failures",
       "completed_at": "2026-12-09T18:57:33+08:00",
-      "physical_gpu": 3
+      "physical_gpu": 3,
+      "group_macro_percent": 53.7044,
+      "realtime_macro_percent": 78.28,
+      "multi_source_macro_percent": 39.9,
+      "context_nonpo_macro_percent": 42.93,
+      "mean_total_seconds": 50.947,
+      "mean_question_after_seconds": 1.861,
+      "mean_ttft_seconds": 1.786,
+      "peak_allocated_gib": 17.626,
+      "peak_reserved_gib": 18.789,
+      "visual_compression": [
+        729,
+        365,
+        183
+      ],
+      "known_failures": [
+        "Real-Time Visual Understanding_sample_332_4",
+        "Real-Time Visual Understanding_sample_332_5"
+      ],
+      "result_file": "results/server2/c5_c6_streamingbench_nonpo_20261209.json"
     },
     "C6_StreamingBench_nonPO": {
       "benchmark": "StreamingBench_full_nonPO",
@@ -256,7 +292,26 @@
       "task_macro_percent": 62.63,
       "status": "complete_with_data_failures",
       "completed_at": "2026-12-09T18:57:33+08:00",
-      "physical_gpu": 3
+      "physical_gpu": 3,
+      "group_macro_percent": 53.4533,
+      "realtime_macro_percent": 79.16,
+      "multi_source_macro_percent": 39.6,
+      "context_nonpo_macro_percent": 41.6,
+      "mean_total_seconds": 54.802,
+      "mean_question_after_seconds": 1.947,
+      "mean_ttft_seconds": 1.878,
+      "peak_allocated_gib": 17.955,
+      "peak_reserved_gib": 19.504,
+      "visual_compression": [
+        729,
+        365,
+        183
+      ],
+      "known_failures": [
+        "Real-Time Visual Understanding_sample_332_4",
+        "Real-Time Visual Understanding_sample_332_5"
+      ],
+      "result_file": "results/server2/c5_c6_streamingbench_nonpo_20261209.json"
     }
   }
 }

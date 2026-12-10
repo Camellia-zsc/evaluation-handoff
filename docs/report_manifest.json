@@ -4,6 +4,11 @@
   "report_data_cutoff": "2026-12-10T00:00:00+08:00",
   "files": [
     {
+      "path": "docs/EviM_三组底座实验与统一资源开销_手动调整基础版_补充B1实时视觉.docx",
+      "sha256": "9c54a1aeae2790e8a5502feb299f1821ff97db77f196724dbfd25d369d7019ee",
+      "bytes": 81262
+    },
+    {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.docx",
       "sha256": "b80afe3f96ee83c2799cb09a10dd8123a1d3dbc3b916a4a57245c953d0c29ad8",
       "bytes": 86429
@@ -29,10 +34,7 @@
     "C3T05/OVOBench_full3035_prompt_ablation"
   ],
   "partial_group": "B1/StreamingBench_realtime2500: 59/2500 running",
-  "unchanged_external_pending_groups": [
-    "C5",
-    "C6"
-  ],
+  "unchanged_external_pending_groups": [],
   "status_policy": "docs/evaluation_status.json",
   "status_audit": {
     "all_tables_checked": true,
@@ -42,7 +44,7 @@
     "new_completed_C2_task": "C2 non-real-time seven tasks complete; 60.96% all non-PO macro",
     "C5_final_data_updated": true,
     "C5_final_task_macro_percent": 57.2293,
-    "C6_live_progress_successful": 819,
+    "C6_live_progress_successful": 3035,
     "new_data_blue": true,
     "remote_server1_content_preserved": true,
     "C6_final_data_updated": true,
@@ -53,7 +55,10 @@
     "baseline_document": "上一阶段版本.docx",
     "baseline_document_scope": "All content in /data/users/zengsichao/home/doc/上一阶段版本.docx treated as previous-stage baseline; later cells/paragraphs marked blue.",
     "C5_previous_stage_accuracy_normalized": true,
-    "C5_C6_streamingbench_nonPO_complete": true
+    "C5_C6_streamingbench_nonPO_complete": true,
+    "C5_streamingbench_task_macro_percent": 62.42,
+    "C6_streamingbench_task_macro_percent": 62.63,
+    "b1_report_doc_updated": true
   },
   "new_pending_groups": [
     "B1/StreamingBench_realtime2500"
@@ -64,7 +69,7 @@
     "results/server2/latest.json"
   ],
   "server2_progress": {
-    "snapshot_at": "2026-11-28T01:21:28+08:00",
+    "snapshot_at": "2026-12-09T18:58:12+08:00",
     "C5": {
       "successful": 3035,
       "correct": 1638,
@@ -165,7 +170,15 @@
       "accuracy_fixed_denominator": 0.6301,
       "task_macro_percent": 62.42,
       "status": "complete_with_data_failures",
-      "physical_gpu": 3
+      "physical_gpu": 3,
+      "group_macro_percent": 53.7044,
+      "realtime_macro_percent": 78.28,
+      "multi_source_macro_percent": 39.9,
+      "context_nonpo_macro_percent": 42.93,
+      "known_failures": [
+        "Real-Time Visual Understanding_sample_332_4",
+        "Real-Time Visual Understanding_sample_332_5"
+      ]
     },
     "C6_StreamingBench_nonPO": {
       "expected": 4250,
@@ -176,7 +189,15 @@
       "accuracy_fixed_denominator": 0.6322,
       "task_macro_percent": 62.63,
       "status": "complete_with_data_failures",
-      "physical_gpu": 3
+      "physical_gpu": 3,
+      "group_macro_percent": 53.4533,
+      "realtime_macro_percent": 79.16,
+      "multi_source_macro_percent": 39.6,
+      "context_nonpo_macro_percent": 41.6,
+      "known_failures": [
+        "Real-Time Visual Understanding_sample_332_4",
+        "Real-Time Visual Understanding_sample_332_5"
+      ]
     }
   },
   "completed_server2_groups": [
@@ -189,8 +210,6 @@
   ],
   "pending_groups": {
     "S1": [
-      "C3/StreamingBench_nonRealtime1750",
-      "C7/OVOBench_full3035",
       "B1/StreamingBench_realtime2500"
     ],
     "S2": []
@@ -201,7 +220,7 @@
     "matches_updated_docx": false,
     "updated_data_visible_in_pdf": false,
     "blue_data_color": "4F81BD/accent1",
-    "note": "DOCX updated with C5/C6 StreamingBench results on 2026-12-09; PDF was not regenerated because no office converter is available on server2."
+    "note": "B1 Word report updated with C5/C6 StreamingBench results on 2026-12-10. Existing PDF was not regenerated because no office converter is available on server2 and therefore does not contain this B1 document update."
   },
   "local_additions_20261202": {
     "scope": "2026-11-29 through 2026-12-03",
@@ -227,5 +246,6 @@
     "status": "complete",
     "result_file": "results/server1/c3t05_prompt_complement_20261210.json",
     "doc_updated": true
-  }
+  },
+  "primary_report_docx": "docs/EviM_三组底座实验与统一资源开销_手动调整基础版_补充B1实时视觉.docx"
 }
