@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-09T18:57:33+08:00",
+  "updated_at": "2026-12-10T00:00:00+08:00",
   "updated_by": "server1",
-  "report_data_cutoff": "2026-12-09T18:57:33+08:00",
+  "report_data_cutoff": "2026-12-10T00:00:00+08:00",
   "files": [
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.docx",
-      "sha256": "2eae26e2a56c6b8ca60286ee6750d6bad2ac829dc2c9fe64165f3f9a1353ba68",
-      "bytes": 85216
+      "sha256": "b80afe3f96ee83c2799cb09a10dd8123a1d3dbc3b916a4a57245c953d0c29ad8",
+      "bytes": 86429
     },
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.pdf",
-      "sha256": "5704538010e6192d0724908b8782418bb7bba86b79cf71fcf30c5f39daddb84d",
-      "bytes": 332284
+      "sha256": "cba1873cd8eb6359e3e4a1c10ee33eae074fc8b20da708a7e9636815b4c095fe",
+      "bytes": 344117
     }
   ],
   "local_results_snapshot": "results/server1/latest.json",
@@ -25,7 +25,8 @@
     "C7/StreamingBench_full_nonPO4250",
     "fixed389_timing_B2_C3_C5_C6_C7",
     "C5/StreamingBench_full_nonPO4250",
-    "C6/StreamingBench_full_nonPO4250"
+    "C6/StreamingBench_full_nonPO4250",
+    "C3T05/OVOBench_full3035_prompt_ablation"
   ],
   "partial_group": "B1/StreamingBench_realtime2500: 59/2500 running",
   "unchanged_external_pending_groups": [
@@ -221,5 +222,10 @@
     "excluded_incomplete_groups": [],
     "attention_implementation": "SDPA for C0-C2 unified resource rerun because local FlashAttention binary is incompatible with torch 2.5.1+cu121",
     "c0_c1_c2_output_root": "outputs/resource_metrics_unified_20261202_389"
+  },
+  "c3t05_prompt_ablation": {
+    "status": "complete",
+    "result_file": "results/server1/c3t05_prompt_complement_20261210.json",
+    "doc_updated": true
   }
 }
