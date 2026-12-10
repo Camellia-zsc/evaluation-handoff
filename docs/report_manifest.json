@@ -5,8 +5,8 @@
   "files": [
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_手动调整基础版_补充B1实时视觉.docx",
-      "sha256": "9c54a1aeae2790e8a5502feb299f1821ff97db77f196724dbfd25d369d7019ee",
-      "bytes": 81262
+      "sha256": "1410c0f6c94b839b05545ba72bc6d471326f29b456bfc4e5263cd3b4933e377b",
+      "bytes": 81528
     },
     {
       "path": "docs/EviM_三组底座实验与统一资源开销_封尾计时修订版_新增评测数据_20261123.docx",
@@ -31,7 +31,7 @@
     "fixed389_timing_B2_C3_C5_C6_C7",
     "C5/StreamingBench_full_nonPO4250",
     "C6/StreamingBench_full_nonPO4250",
-    "C3T05/OVOBench_full3035_prompt_ablation"
+    "C3(新提示词)/OVOBench_full3035_prompt_ablation"
   ],
   "partial_group": "B1/StreamingBench_realtime2500: 59/2500 running",
   "unchanged_external_pending_groups": [],
@@ -242,10 +242,11 @@
     "attention_implementation": "SDPA for C0-C2 unified resource rerun because local FlashAttention binary is incompatible with torch 2.5.1+cu121",
     "c0_c1_c2_output_root": "outputs/resource_metrics_unified_20261202_389"
   },
-  "c3t05_prompt_ablation": {
+  "primary_report_docx": "docs/EviM_三组底座实验与统一资源开销_手动调整基础版_补充B1实时视觉.docx",
+  "c3_new_prompt_ablation": {
     "status": "complete",
-    "result_file": "results/server1/c3t05_prompt_complement_20261210.json",
-    "doc_updated": true
-  },
-  "primary_report_docx": "docs/EviM_三组底座实验与统一资源开销_手动调整基础版_补充B1实时视觉.docx"
+    "result_file": "results/server1/c3_new_prompt_20261210.json",
+    "doc_updated": true,
+    "display_name": "C3(新提示词)"
+  }
 }

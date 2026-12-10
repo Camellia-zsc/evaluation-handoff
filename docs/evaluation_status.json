@@ -127,7 +127,7 @@
       "accuracy_group_macro": 0.536088888888889,
       "accuracy_fixed_denominator": 0.6341176470588236
     },
-    "C3T05_OVOBench_full3035_prompt_ablation": {
+    "C3_new_prompt_OVOBench_full3035": {
       "attempted": 3035,
       "successful": 3035,
       "failed": 0,
@@ -138,7 +138,8 @@
       "peak_allocated_gib": 17.768,
       "status": "complete",
       "completed_at": "2026-12-10",
-      "result_file": "results/server1/c3t05_prompt_complement_20261210.json"
+      "result_file": "results/server1/c3_new_prompt_20261210.json",
+      "display_name": "C3(新提示词)"
     }
   },
   "updated_by": "S1",

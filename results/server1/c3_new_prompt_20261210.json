@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "group": "C3T05",
+  "group": "C3(新提示词)",
   "parent_configuration": "C3",
   "benchmark": "OVOBench_full3035",
   "status": "complete",
@@ -245,7 +245,7 @@
   },
   "aggregation_note": "准确率同时保留全题微平均与12任务等权宏平均；本组完整覆盖3035题。",
   "source_files": {
-    "metrics": "results/server1/c3t05_prompt_complement_20261210.json",
+    "metrics": "results/server1/c3_new_prompt_20261210.json",
     "prompt_policy": "prompt-only ablation; full prompt text retained in local experiment record"
   }
 }

@@ -534,7 +534,7 @@
   },
   "status_policy": "../../docs/evaluation_status.json",
   "A_group_additional_evaluations_scheduled": false,
-  "report_status": "C3T05 prompt-only OVOBench complete (3035/3035, 12-task macro 58.114%); existing pending entries preserved",
+  "report_status": "C3(新提示词) prompt-only OVOBench complete (3035/3035, 12-task macro 58.114%); existing pending entries preserved",
   "pending_evaluations": {
     "B1_RT": {
       "benchmark": "StreamingBench_realtime2500",
@@ -558,7 +558,7 @@
       "accuracy_task_macro": 0.5847586720078737,
       "mean_seconds": 24.817527975908693
     },
-    "C3T05_OVOBench_full3035_prompt_ablation": {
+    "C3_new_prompt_OVOBench_full3035": {
       "benchmark": "OVOBench_full3035",
       "attempted": 3035,
       "successful": 3035,
@@ -568,7 +568,8 @@
       "accuracy_micro": 0.5466227347611202,
       "mean_seconds": 27.915398243686287,
       "peak_allocated_gib": 17.76777458190918,
-      "result_file": "results/server1/c3t05_prompt_complement_20261210.json"
+      "result_file": "results/server1/c3_new_prompt_20261210.json",
+      "display_name": "C3(新提示词)"
     }
   }
 }
